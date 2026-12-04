@@ -1,0 +1,522 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #171717;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* NAVIGATION */
+.navbar {
+    width: 100%;
+    padding: 22px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    font-size: 14px;
+    color: #555555;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #000000;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* HOME SECTION */
+
+/* HOME SECTION */
+.hero {
+    min-height: 85vh;
+    padding: 100px 12% 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 380px;
+    justify-self: end;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    display: block;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+    .hero {
+        padding: 80px 7% 50px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+        justify-self: center;
+    }
+
+    .hero-image img {
+        height: 380px;
+    }
+}
+
+
+.small-heading {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #777777;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 76px);
+    line-height: 1.15;
+    letter-spacing: -3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #777777;
+}
+
+.hero h2 {
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.button {
+    padding: 13px 24px;
+    border: 1px solid #171717;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.dark-button {
+    background: #171717;
+    color: #ffffff;
+}
+
+.dark-button:hover {
+    background: #444444;
+}
+
+.light-button:hover {
+    background: #eeeeee;
+}
+
+.scroll-text {
+    margin-top: 75px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #888888;
+}
+
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 110px 12%;
+}
+
+.section-title {
+    font-size: 44px;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.about-description,
+.section-description,
+.contact-description {
+    max-width: 700px;
+    color: #666666;
+    margin-bottom: 45px;
+}
+
+
+/* ABOUT CARDS */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    padding: 28px;
+    border: 1px solid #e8e8e8;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.info-card:hover,
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #999999;
+}
+
+.info-card h3,
+.objective h3 {
+    margin-bottom: 15px;
+    font-size: 19px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+    color: #666666;
+    font-size: 14px;
+}
+
+.objective {
+    margin-top: 25px;
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+.objective p {
+    color: #666666;
+}
+
+
+/* PROJECTS */
+.projects-section {
+    background: #f8f8f8;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    padding: 35px;
+    border: 1px solid #e5e5e5;
+    background: #ffffff;
+    transition: 0.3s;
+}
+
+.project-number {
+    font-size: 13px;
+    color: #999999;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin: 20px 0 12px;
+}
+
+.project-card p {
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    font-size: 11px;
+    padding: 5px 12px;
+    background: #eeeeee;
+    border-radius: 20px;
+}
+
+
+/* CONTACT */
+.contact-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-description {
+    margin-bottom: 30px;
+}
+
+.contact-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contact-links a {
+    border-bottom: 1px solid #171717;
+    padding: 8px 5px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    color: #888888;
+}
+
+
+/* FOOTER */
+footer {
+    padding: 25px 9%;
+    background: #171717;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+footer a {
+    color: #cccccc;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        background: #ffffff;
+        border-bottom: 1px solid #eeeeee;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar nav.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 100px 7%;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .section {
+        padding: 80px 7%;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .info-grid,
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 25px 7%;
+    }
+}
+
+
+/* DARK MODE BUTTON */
+.theme-toggle {
+    padding: 9px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 20px;
+    background: white;
+    color: #171717;
+    cursor: pointer;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #eeeeee;
+}
+
+
+/* DARK MODE COLORS */
+html[data-theme="dark"] body {
+    background: #171717;
+    color: #f5f5f5;
+}
+
+html[data-theme="dark"] .navbar {
+    background: #171717;
+    border-bottom-color: #333333;
+}
+
+html[data-theme="dark"] .navbar nav a {
+    color: #cccccc;
+}
+
+html[data-theme="dark"] .navbar nav a:hover {
+    color: white;
+}
+
+html[data-theme="dark"] .hero h1 span {
+    color: #aaaaaa;
+}
+
+html[data-theme="dark"] .hero-description,
+html[data-theme="dark"] .about-description,
+html[data-theme="dark"] .section-description,
+html[data-theme="dark"] .contact-description {
+    color: #bbbbbb;
+}
+
+html[data-theme="dark"] .small-heading,
+html[data-theme="dark"] .scroll-text {
+    color: #aaaaaa;
+}
+
+html[data-theme="dark"] .info-card,
+html[data-theme="dark"] .project-card {
+    background: #222222;
+    border-color: #444444;
+}
+
+html[data-theme="dark"] .info-card ul,
+html[data-theme="dark"] .project-card p {
+    color: #bbbbbb;
+}
+
+html[data-theme="dark"] .objective,
+html[data-theme="dark"] .projects-section {
+    background: #202020;
+}
+
+html[data-theme="dark"] .objective p {
+    color: #bbbbbb;
+}
+
+html[data-theme="dark"] .tags span {
+    background: #444444;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .contact-links a {
+    border-bottom-color: white;
+}
+
+html[data-theme="dark"] .contact-links a:hover {
+    color: #aaaaaa;
+}
+
+html[data-theme="dark"] footer {
+    background: #080808;
+}
+
+html[data-theme="dark"] .theme-toggle {
+    background: #333333;
+    color: white;
+    border-color: #555555;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+    background: #444444;
+}
+
+/* SMOOTH COLOR TRANSITION */
+body,
+.navbar,
+.info-card,
+.project-card,
+.objective,
+.projects-section,
+footer {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}

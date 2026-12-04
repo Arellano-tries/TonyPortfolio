@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tony Arellano | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#home" class="logo">NE.</a>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!-- DARK MODE BUTTON -->
+    <button class="theme-toggle" id="theme-toggle"
+        type="button">
+        🌙 Dark
+    </button>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Toggle navigation">☰</button>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <main>
+
+        
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <!-- LEFT SIDE: INTRODUCTION -->
+        <div class="hero-text">
+
+            <p class="small-heading">
+                WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1>
+                Hi, I'm <span>Tony Arellano.</span>
+            </h1>
+
+            <h2>Aspiring Software Developer</h2>
+
+            <p class="hero-description">
+                An IT student learning programming and web
+                development. Passionate about creating useful
+                programs and exploring new technologies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="button dark-button">
+                    Explore My Work
+                </a>
+
+                <a href="#contact" class="button light-button">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE: PROFILE IMAGE -->
+        <div class="hero-image">
+            <img src="images/profile.jpeg"
+                 alt="Photo of Tony Arellano">
+        </div>
+
+    </div>
+
+    <p class="scroll-text">SCROLL TO EXPLORE ↓</p>
+
+</section>
+
+
+
+        <!-- ABOUT SECTION -->
+        <section class="section" id="about">
+
+            <p class="small-heading">GET TO KNOW ME</p>
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-description">
+                I am a Bachelor of Science in Information Technology
+                student who is continuously learning programming,
+                web development, and software creation.
+
+                I enjoy exploring technology and improving my skills
+                through school activities and personal projects.
+            </p>
+
+            <div class="info-grid">
+
+                <div class="info-card">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>C#</li>
+                        <li>Basic Programming</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Tools</h3>
+                    <ul>
+                        <li>Visual Studio</li>
+                        <li>Visual Studio Code</li>
+                        <li>GitHub</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Education</h3>
+                    <ul>
+                        <li>Bachelor of Science in Information Technology</li>
+                        <li>BSIT Student</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>Interests</h3>
+                    <ul>
+                        <li>Web Development</li>
+                        <li>Programming</li>
+                        <li>Game Development</li>
+                        <li>Learning New Technologies</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="objective">
+                <h3>Personal Objective</h3>
+                <p>
+                    My goal is to become a skilled IT professional
+                    by continuously learning, practicing, and
+                    developing useful applications.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+
+            <p class="small-heading">MY RECENT WORK</p>
+            <h2 class="section-title">Selected Projects</h2>
+
+            <p class="section-description">
+                Here are some of the projects I have worked on
+                during my learning journey.
+            </p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <span class="project-number">01</span>
+                    <h3>Student Grade Calculator</h3>
+
+                    <p>
+                        A C# Windows Forms application that calculates
+                        a student's average grade and displays
+                        the corresponding remarks.
+                    </p>
+
+                    <div class="tags">
+                        <span>C#</span>
+                        <span>Windows Forms</span>
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+                    <span class="project-number">02</span>
+                    <h3>Registration Form</h3>
+
+                    <p>
+                        A multi-form registration system that collects
+                        personal information, contact details,
+                        and account information.
+                    </p>
+
+                    <div class="tags">
+                        <span>C#</span>
+                        <span>Windows Forms</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+
+            <p class="small-heading">LET'S CONNECT</p>
+
+            <h2 class="section-title">
+                Get In Touch
+            </h2>
+
+            <p class="contact-description">
+                Thank you for visiting my portfolio.
+                Feel free to connect with me through my links below.
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:tonyarellanowork@gmail.com">
+                    Email Me : tonyarellanowork@gmail.com
+                </a>
+
+                <a href="https://github.com/Arellano-tries"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© <span id="year"></span> Tony Arellano. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+</body>
+</html>
